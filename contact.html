@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Mamtoni Hotel — enquiries, reservations, and directions to our luxury African retreat.">
+  <title>Contact Us — Mamtoni Hotel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER / NAV ==================== -->
+  <header class="site-header">
+    <nav class="nav-inner container">
+      <a href="index.html" class="nav-logo">Mamtoni <span>Hotel</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ==================== PAGE HERO ==================== -->
+  <section class="hero hero-page">
+    <div class="hero-bg">
+      <img src="images/hotel-exterior.png" alt="Mamtoni Hotel exterior entrance at daytime">
+    </div>
+    <div class="hero-content">
+      <p class="section-subtitle">Get in Touch</p>
+      <h1>Contact Us</h1>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT: INFO + FORM ==================== -->
+  <section class="section-pad" id="contact">
+    <div class="container contact-grid">
+      <!-- Left: Contact Info -->
+      <div class="contact-info">
+        <p class="section-subtitle">Reach Out</p>
+        <h2>We'd Love to Hear from You</h2>
+        <p>
+          Whether you're planning a getaway, organising a celebration, or simply have a
+          question — our reservations team is here to help. Reach us by phone, email,
+          or fill in the form and we'll respond within 24 hours.
+        </p>
+
+        <ul class="contact-details">
+          <li>
+            <span class="contact-icon">◆</span>
+            123 Savanna Road, Arusha, Tanzania
+          </li>
+          <li>
+            <span class="contact-icon">◆</span>
+            <a href="tel:+255123456789">+255 123 456 789</a>
+          </li>
+          <li>
+            <span class="contact-icon">◆</span>
+            <a href="mailto:reservations@mamtonihotel.com">reservations@mamtonihotel.com</a>
+          </li>
+        </ul>
+
+        <!-- Hours Table -->
+        <table class="hours-table">
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>Hours</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Reception Desk</td>
+              <td>24 Hours, 7 Days</td>
+            </tr>
+            <tr>
+              <td>Check-In</td>
+              <td>2:00 PM — 10:00 PM</td>
+            </tr>
+            <tr>
+              <td>Check-Out</td>
+              <td>6:00 AM — 11:00 AM</td>
+            </tr>
+            <tr>
+              <td>Restaurant</td>
+              <td>6:30 AM — 10:30 PM</td>
+            </tr>
+            <tr>
+              <td>Spa Appointments</td>
+              <td>9:00 AM — 7:00 PM</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Right: Contact Form -->
+      <div class="contact-form-wrap">
+        <form class="contact-form" action="#" method="post" id="booking-form">
+          <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Jane Doe" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+255 000 000 000">
+          </div>
+
+          <div class="form-group">
+            <label for="guests">Number of Guests</label>
+            <select id="guests" name="guests">
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5+">5+ Guests</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="checkin">Check-In Date</label>
+            <input type="date" id="checkin" name="checkin" required>
+          </div>
+
+          <div class="form-group">
+            <label for="checkout">Check-Out Date</label>
+            <input type="date" id="checkout" name="checkout" required>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Special requests, dietary requirements, or questions…"></textarea>
+          </div>
+
+          <div class="form-group full-width">
+            <button type="submit" class="btn btn-filled" style="width:100%;">Send Enquiry</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MAP PLACEHOLDER ==================== -->
+  <section id="map">
+    <div class="map-placeholder">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3984.123456!2d36.6822!3d-3.3725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zM8KwMjInMjEuMCJTIDM2wrA0MCc1Ni4wIkU!5e0!3m2!1sen!2stz!4v1700000000000"
+        width="100%" height="340" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Mamtoni Hotel location on Google Maps">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Mamtoni Hotel</h3>
+          <p>An exclusive luxury retreat where nature's grandeur meets timeless hospitality. Come as a guest, leave as family.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Rooms &amp; Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul>
+            <li>123 Savanna Road, Arusha, Tanzania</li>
+            <li><a href="tel:+255123456789">+255 123 456 789</a></li>
+            <li><a href="mailto:reservations@mamtonihotel.com">reservations@mamtonihotel.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Mamtoni Hotel. All rights reserved.</p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://twitter.com" target="_blank" rel="noopener">Twitter</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

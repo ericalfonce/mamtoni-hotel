@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Mamtoni Hotel's room types, amenities, and services — from Standard Rooms to Executive Suites.">
+  <title>Rooms &amp; Services — Mamtoni Hotel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER / NAV ==================== -->
+  <header class="site-header">
+    <nav class="nav-inner container">
+      <a href="index.html" class="nav-logo">Mamtoni <span>Hotel</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ==================== PAGE HERO ==================== -->
+  <section class="hero hero-page">
+    <div class="hero-bg">
+      <img src="images/room-deluxe.png" alt="Luxurious hotel room with warm lighting and elegant furnishings">
+    </div>
+    <div class="hero-content">
+      <p class="section-subtitle">Accommodation</p>
+      <h1>Rooms &amp; Services</h1>
+    </div>
+  </section>
+
+  <!-- ==================== ROOM CARDS ==================== -->
+  <section class="section-pad" id="rooms">
+    <div class="container text-center">
+      <p class="section-subtitle">Stay with Us</p>
+      <h2 class="section-title">Our Room Collection</h2>
+      <hr class="divider">
+
+      <div class="room-cards">
+        <!-- Standard Room -->
+        <div class="room-card">
+          <div class="room-card-img">
+            <img src="images/room-deluxe.png" alt="Standard Room with queen-size bed and warm earth tones">
+          </div>
+          <div class="room-card-body">
+            <h3>Standard Room</h3>
+            <p class="price">$180 / night</p>
+            <p>A cosy retreat with queen-size bed, en-suite bathroom, and garden views. Perfect for solo travellers or couples.</p>
+          </div>
+        </div>
+
+        <!-- Deluxe Room -->
+        <div class="room-card">
+          <div class="room-card-img">
+            <img src="images/room-deluxe.png" alt="Deluxe Room with king-size bed and emerald velvet headboard">
+          </div>
+          <div class="room-card-body">
+            <h3>Deluxe Room</h3>
+            <p class="price">$280 / night</p>
+            <p>Spacious elegance with a king-size bed, private balcony, and handcrafted furnishings. Includes a minibar and lounge seating.</p>
+          </div>
+        </div>
+
+        <!-- Executive Suite -->
+        <div class="room-card">
+          <div class="room-card-img">
+            <img src="images/dining.png" alt="Executive Suite with separate living area and panoramic windows">
+          </div>
+          <div class="room-card-body">
+            <h3>Executive Suite</h3>
+            <p class="price">$450 / night</p>
+            <p>A premium suite with separate lounge, writing desk, rainfall shower, and sweeping savanna views from floor-to-ceiling windows.</p>
+          </div>
+        </div>
+
+        <!-- Family Suite -->
+        <div class="room-card">
+          <div class="room-card-img">
+            <img src="images/spa.png" alt="Family Suite with two bedrooms and a private sitting area">
+          </div>
+          <div class="room-card-body">
+            <h3>Family Suite</h3>
+            <p class="price">$520 / night</p>
+            <p>Two interconnecting bedrooms, a shared living space, and child-friendly amenities — designed for families seeking comfort and togetherness.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ROOM COMPARISON TABLE ==================== -->
+  <section class="section-pad" style="background: var(--clr-white);" id="comparison">
+    <div class="container">
+      <p class="section-subtitle text-center">At a Glance</p>
+      <h2 class="section-title text-center">Room Comparison</h2>
+      <hr class="divider">
+
+      <div class="table-wrap">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Room Type</th>
+              <th>Price / Night</th>
+              <th>Capacity</th>
+              <th>Size</th>
+              <th>Key Amenities</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Standard Room</td>
+              <td>$180</td>
+              <td>2 Guests</td>
+              <td>32 m²</td>
+              <td>Queen bed, en-suite bath, garden view, Wi-Fi, minibar</td>
+            </tr>
+            <tr>
+              <td>Deluxe Room</td>
+              <td>$280</td>
+              <td>2 Guests</td>
+              <td>48 m²</td>
+              <td>King bed, private balcony, lounge chair, minibar, safe</td>
+            </tr>
+            <tr>
+              <td>Executive Suite</td>
+              <td>$450</td>
+              <td>2 Guests</td>
+              <td>72 m²</td>
+              <td>King bed, separate lounge, writing desk, rainfall shower, panoramic view</td>
+            </tr>
+            <tr>
+              <td>Family Suite</td>
+              <td>$520</td>
+              <td>4 Guests</td>
+              <td>95 m²</td>
+              <td>2 bedrooms, living area, kitchenette, child amenities, garden access</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== AMENITIES ==================== -->
+  <section class="section-pad" id="amenities">
+    <div class="container text-center">
+      <p class="section-subtitle">Everything You Need</p>
+      <h2 class="section-title">Hotel Amenities</h2>
+      <hr class="divider">
+
+      <ul class="amenities-grid">
+        <li class="amenity-item"><span class="amenity-icon">☐</span> Free High-Speed Wi-Fi</li>
+        <li class="amenity-item"><span class="amenity-icon">◎</span> Infinity Swimming Pool</li>
+        <li class="amenity-item"><span class="amenity-icon">◈</span> Full-Service Spa</li>
+        <li class="amenity-item"><span class="amenity-icon">▣</span> Fitness Centre &amp; Gym</li>
+        <li class="amenity-item"><span class="amenity-icon">✦</span> Fine Dining Restaurant</li>
+        <li class="amenity-item"><span class="amenity-icon">◇</span> Poolside Bar &amp; Lounge</li>
+        <li class="amenity-item"><span class="amenity-icon">△</span> Airport Shuttle Service</li>
+        <li class="amenity-item"><span class="amenity-icon">○</span> 24-Hour Room Service</li>
+        <li class="amenity-item"><span class="amenity-icon">□</span> Concierge &amp; Tour Desk</li>
+        <li class="amenity-item"><span class="amenity-icon">◆</span> Laundry &amp; Dry Cleaning</li>
+        <li class="amenity-item"><span class="amenity-icon">▷</span> On-Site Parking</li>
+        <li class="amenity-item"><span class="amenity-icon">☆</span> Children's Play Area</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Mamtoni Hotel</h3>
+          <p>An exclusive luxury retreat where nature's grandeur meets timeless hospitality. Come as a guest, leave as family.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Rooms &amp; Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul>
+            <li>123 Savanna Road, Arusha, Tanzania</li>
+            <li><a href="tel:+255123456789">+255 123 456 789</a></li>
+            <li><a href="mailto:reservations@mamtonihotel.com">reservations@mamtonihotel.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Mamtoni Hotel. All rights reserved.</p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://twitter.com" target="_blank" rel="noopener">Twitter</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
